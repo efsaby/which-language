@@ -21,6 +21,11 @@ This project helps answer questions like:
 
 Today the canonical bundled problem is **MiniGit**, but the benchmark runner is structured so new problems can be added under `problems/<problem>/`.
 
+### Advanced Intelligence Metrics
+
+- **Ecosystem Hallucination Rate:** Measures the AI's tendency to invent non-existent libraries, methods, or syntax rules, particularly in languages with vast ecosystems.
+- **Resource Awareness & Safety:** Evaluates the AI's discipline in low-level operations, focusing on manual memory management, preventing memory leaks, and safe pointer usage.
+
 ## The mental model
 
 Think of the benchmark as a matrix:
